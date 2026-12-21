@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-canvas: #F6F8F7;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #EFF3F0;
+  --color-border-hairline: #DCE2DE;
+  --color-ink: #0F1A14;
+  --color-ink-muted: #4C5B53;
+  --color-accent: #116B43;
+  --color-accent-hover: #0D5636;
+  --color-accent-soft: #EAF4EF;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+  }
+
+  button,
+  a,
+  select,
+  input {
+    font-family: inherit;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom scrollbars for the spreadsheet and inspector panes */
+.sheet-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.sheet-scroll::-webkit-scrollbar-track {
+  background: #F1F4F2;
+}
+
+.sheet-scroll::-webkit-scrollbar-thumb {
+  background: #C5CEC9;
+  border-radius: 4px;
+}
+
+.sheet-scroll::-webkit-scrollbar-thumb:hover {
+  background: #9FAEA6;
+}

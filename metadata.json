@@ -1,0 +1,6 @@
+{
+  "name": "SheetSnap",
+  "description": "Free browser-based image to Excel converter. Extract tables from JPG, PNG, and screenshots into editable XLSX and CSV spreadsheets locally with no API or uploads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
